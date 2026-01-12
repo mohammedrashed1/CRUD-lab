@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Update <%= foundCar.name %></h1>
+
+    <form action="/cars/update/<%= foundCar._id %>" method="post">
+
+        <label for="name">Name:</label>
+        <input value="<%= foundCar.name %>" name="name" id="name" type="text">
+
+        <label for="isAvailable">Is it available: </label>
+        <input <% if(foundCar.isAvailable) {%> checked <% } %> name="isAvailable" id="isAvailable" type="checkbox">
+
+    
+        <button >Update Car</button>
+    </form>
+</body>
+</html>
